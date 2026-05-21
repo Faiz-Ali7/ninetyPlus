@@ -1,0 +1,6 @@
+{
+  "name": "Ninety Plus Coffee",
+  "description": "A handcrafted, premium coffee shop website featuring natural visual storytelling, an interactive menu, cinematic image grids, and elegant micro-animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

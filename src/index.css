@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #1a1614; /* warm coffee black / deep charcoal brown */
+    color: #f5f2ed; /* luxury soft cream white */
+  }
+
+  /* Custom selection */
+  ::selection {
+    background-color: #c4a484;
+    color: #1a1614;
+  }
+}
+
+/* Custom horizontal and vertical scrollbars matching copper/coffee colors */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1614;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3d3029;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c4a484;
+}
+
+/* Elegant radial gradients for moody lighting */
+.ambient-glow {
+  background: radial-gradient(circle at 50% 50%, rgba(196, 164, 210, 0.08) 0%, rgba(26, 22, 20, 0) 70%);
+}
+
+.ambient-glow-subtle {
+  background: radial-gradient(circle at 50% 0%, rgba(196, 164, 132, 0.12) 0%, rgba(26, 22, 20, 0) 50%);
+}
+
