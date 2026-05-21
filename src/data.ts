@@ -77,7 +77,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     subtitle: 'Where Taste Transcends the Scale',
     content: 'We founded Ninety Plus on a simple, uncompromising premise: to seek out coffees that score 90 points or higher on the strict specialty coffee scale. This pursuit led us to deep relationships with micro-lot farmers in the volcanic highlands of Panama and the ancient forests of Ethiopia. We don’t just buy beans; we curate soil, climate, and fermentation variables in unison.',
     badge: 'Our Origin',
-    image: '/src/assets/images/coffee_beans_1779376657261.png',
+    image: '/images/coffee_beans_1779376657261.png',
     align: 'left'
   },
   {
@@ -87,7 +87,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     subtitle: 'Crafting Intimacy Over Steam',
     content: 'A great cup of coffee is an exchange of stories. Every morning, our baristas carefully measure TDS, test water mineralization, and adjust pressure profiles on our customized espresso machines. This scientific discipline is married to a warm, humble hospitality—shaping a slow coffee movement that welcomes you to stay, observe, and connect with the hands that nurtured the harvest.',
     badge: 'The Craft',
-    image: '/src/assets/images/barista_pouring_1779376635488.png',
+    image: '/images/barista_pouring_1779376635488.png',
     align: 'right'
   }
 ];
@@ -98,7 +98,7 @@ export const EXPERIENCE_SCENES: ExperienceScene[] = [
     title: 'Designed for Quiet Focus',
     subtitle: 'Slow Minimalist Interior',
     description: 'Constructed from salvaged dark pine, hand-cast concrete, and patinated copper rails. Floor-to-ceiling glass captures the quiet movement of rain, creating a warm, protective sanctuary.',
-    image: '/src/assets/images/cafe_interior_1779376680688.png',
+    image: '/images/cafe_interior_1779376680688.png',
     stat: { value: '24', label: 'Handcrafted Seats' }
   },
   {

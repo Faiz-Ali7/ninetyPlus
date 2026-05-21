@@ -22,7 +22,7 @@ export default function Hero({ onOpenReservation, onExploreMenu }: HeroProps) {
       {/* Background Cinematic Image with custom overlays */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/src/assets/images/hero_coffee_shop_1779376606748.png"
+          src="/images/hero_coffee_shop_1779376606748.png"
           alt="Cinematic Ninety Plus café ambiance"
           referrerPolicy="no-referrer"
           className="h-full w-full object-cover object-center opacity-40 scale-102 filter brightness-[0.65] contrast-[1.05]"

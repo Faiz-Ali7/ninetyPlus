@@ -102,7 +102,7 @@ export default function InteractiveMenu() {
 
                 {/* Main 3D Isolated Cup Model Image */}
                 <img
-                  src="/src/assets/images/signature_cup_1779376703969.png"
+                  src="/images/signature_cup_1779376703969.png"
                   alt="3D Ninety Plus Signature Cup"
                   referrerPolicy="no-referrer"
                   className="h-full w-full object-cover rounded-xl scale-105 filter brightness-[0.9] contrast-[1.05]"
